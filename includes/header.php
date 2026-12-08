@@ -30,17 +30,12 @@ $initials = user_initials($userName);
         <span class="ambient-orb ambient-orb-3"></span>
     </div>
 
-    <div class="sidebar-backdrop" id="sidebarBackdrop" aria-hidden="true"></div>
-
     <div class="app-shell">
         <?php require __DIR__ . '/sidebar.php'; ?>
 
         <div class="app-main">
             <header class="topbar glass-panel">
                 <div class="topbar-left">
-                    <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="appSidebar">
-                        <?= icon('menu') ?>
-                    </button>
                     <div>
                         <h1 class="topbar-title"><?= e($pageTitle) ?></h1>
                     </div>

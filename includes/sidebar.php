@@ -43,9 +43,6 @@ $navItems = [
                 <small>Task Workspace</small>
             </span>
         </a>
-        <button type="button" class="icon-btn sidebar-close-btn" id="sidebarCloseBtn" aria-label="Tutup menu navigasi">
-            <?= icon('x') ?>
-        </button>
     </div>
 
     <nav class="sidebar-nav">

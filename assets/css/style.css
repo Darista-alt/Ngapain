@@ -141,7 +141,6 @@ textarea {
 /* ---------- App Layout Shell ---------- */
 .app-shell {
     position: relative;
-    z-index: 1;
     display: flex;
     min-height: 100vh;
     width: 100%;
@@ -206,10 +205,6 @@ textarea {
 .brand-text small {
     font-size: 0.74rem;
     color: var(--text-secondary);
-}
-
-.sidebar-close-btn {
-    display: none;
 }
 
 .sidebar-nav {
@@ -301,10 +296,6 @@ textarea {
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
-}
-
-.mobile-menu-btn {
-    display: none;
 }
 
 .topbar-right {
@@ -1347,10 +1338,6 @@ textarea.form-control {
     display: none;
 }
 
-.sidebar-backdrop {
-    display: none;
-}
-
 /* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
@@ -1415,33 +1402,7 @@ textarea.form-control {
 /* Mobile (<= 767px, target 390px & 360px) */
 @media (max-width: 767px) {
     .app-sidebar {
-        top: 0;
-        left: 0;
-        bottom: 0;
-        width: 264px;
-        border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
-        transform: translateX(-105%);
-        background: rgba(255, 255, 255, 0.96);
-    }
-
-    .app-sidebar.is-open {
-        transform: translateX(0);
-    }
-
-    .sidebar-close-btn {
-        display: inline-flex;
-    }
-
-    .sidebar-backdrop.is-open {
-        display: block;
-        position: fixed;
-        inset: 0;
-        background: rgba(17, 24, 39, 0.35);
-        z-index: 35;
-    }
-
-    .mobile-menu-btn {
-        display: inline-flex;
+        display: none;
     }
 
     .app-main {

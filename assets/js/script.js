@@ -1,36 +1,11 @@
 /**
  * Ngapain UI Interaction Script
- * Hanya menangani interaksi UI: drawer sidebar, dropdown akun, modal, konfirmasi hapus, dan alert.
+ * Menangani interaksi UI: dropdown akun, modal, konfirmasi hapus, dan alert.
  */
 (function () {
     'use strict';
 
-    // 1. Mobile Sidebar Drawer
-    const sidebar = document.getElementById('appSidebar');
-    const sidebarBackdrop = document.getElementById('sidebarBackdrop');
-    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-    const sidebarCloseBtn = document.getElementById('sidebarCloseBtn');
-
-    function setSidebarOpen(isOpen) {
-        if (!sidebar || !sidebarBackdrop) return;
-        sidebar.classList.toggle('is-open', isOpen);
-        sidebarBackdrop.classList.toggle('is-open', isOpen);
-        if (mobileMenuBtn) {
-            mobileMenuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-        }
-    }
-
-    if (mobileMenuBtn) {
-        mobileMenuBtn.addEventListener('click', () => setSidebarOpen(true));
-    }
-    if (sidebarCloseBtn) {
-        sidebarCloseBtn.addEventListener('click', () => setSidebarOpen(false));
-    }
-    if (sidebarBackdrop) {
-        sidebarBackdrop.addEventListener('click', () => setSidebarOpen(false));
-    }
-
-    // 2. Account Dropdown Menu
+    // 1. Account Dropdown Menu
     const accountMenuBtn = document.getElementById('accountMenuBtn');
     const accountDropdown = document.getElementById('accountDropdown');
 
@@ -107,7 +82,6 @@
 
     document.addEventListener('keydown', (event) => {
         if (event.key === 'Escape') {
-            setSidebarOpen(false);
             document.querySelectorAll('.modal-overlay.is-open').forEach(closeModal);
         }
     });
