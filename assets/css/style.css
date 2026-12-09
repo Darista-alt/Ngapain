@@ -697,14 +697,23 @@ textarea {
 }
 
 .stat-icon {
-    width: 34px;
-    height: 34px;
+    width: 36px;
+    height: 36px;
     border-radius: 10px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    flex-shrink: 0;
+    overflow: hidden;
     background: var(--secondary);
     color: var(--primary);
+}
+
+.stat-icon-img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+    display: block;
 }
 
 .stat-icon.is-warning {

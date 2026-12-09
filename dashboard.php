@@ -53,7 +53,9 @@ require __DIR__ . '/includes/header.php';
     <article class="glass-card stat-card">
         <div class="stat-card-top">
             <span class="stat-label">Total Active Tasks</span>
-            <span class="stat-icon"><?= icon('layers') ?></span>
+            <span class="stat-icon">
+                <img src="gambar/buku%20active%20task.png" alt="Total Active Tasks" class="stat-icon-img" width="36" height="36">
+            </span>
         </div>
         <div class="stat-value"><?= $stats['total_active'] ?></div>
     </article>
@@ -61,7 +63,9 @@ require __DIR__ . '/includes/header.php';
     <article class="glass-card stat-card">
         <div class="stat-card-top">
             <span class="stat-label">Pending Tasks</span>
-            <span class="stat-icon is-warning"><?= icon('clock') ?></span>
+            <span class="stat-icon is-warning">
+                <img src="gambar/jam%20pasir%20pending%20task.jpg" alt="Pending Tasks" class="stat-icon-img" width="36" height="36">
+            </span>
         </div>
         <div class="stat-value"><?= $stats['pending'] ?></div>
     </article>
@@ -69,7 +73,9 @@ require __DIR__ . '/includes/header.php';
     <article class="glass-card stat-card">
         <div class="stat-card-top">
             <span class="stat-label">In Progress Tasks</span>
-            <span class="stat-icon is-info"><?= icon('check-square') ?></span>
+            <span class="stat-icon is-info">
+                <img src="gambar/work%20in%20progress.png" alt="In Progress Tasks" class="stat-icon-img" width="36" height="36">
+            </span>
         </div>
         <div class="stat-value"><?= $stats['in_progress'] ?></div>
     </article>
@@ -77,7 +83,9 @@ require __DIR__ . '/includes/header.php';
     <article class="glass-card stat-card">
         <div class="stat-card-top">
             <span class="stat-label">Completed Tasks</span>
-            <span class="stat-icon is-success"><?= icon('check-circle-2') ?></span>
+            <span class="stat-icon is-success">
+                <img src="gambar/centang%20completed%20task.png" alt="Completed Tasks" class="stat-icon-img" width="36" height="36">
+            </span>
         </div>
         <div class="stat-value"><?= $stats['completed'] ?></div>
     </article>
@@ -85,7 +93,9 @@ require __DIR__ . '/includes/header.php';
     <article class="glass-card stat-card">
         <div class="stat-card-top">
             <span class="stat-label">Overdue Tasks</span>
-            <span class="stat-icon is-danger"><?= icon('alert-triangle') ?></span>
+            <span class="stat-icon is-danger">
+                <img src="gambar/warning%20pverdue%20task.png" alt="Overdue Tasks" class="stat-icon-img" width="36" height="36">
+            </span>
         </div>
         <div class="stat-value"><?= $stats['overdue'] ?></div>
     </article>
