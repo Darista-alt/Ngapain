@@ -4,29 +4,43 @@
    ========================================================================== */
 
 :root {
-    --primary: #164E3B;
-    --primary-hover: #103B2C;
-    --primary-soft: rgba(22, 78, 59, 0.08);
-    --secondary: #DCEFE5;
-    --bg-base: #F3F8F5;
-    --surface: rgba(255, 255, 255, 0.68);
-    --surface-strong: rgba(255, 255, 255, 0.86);
-    --surface-solid: #FFFFFF;
-    --border-glass: rgba(255, 255, 255, 0.78);
-    --border-subtle: rgba(22, 78, 59, 0.10);
+     /* Primary */
+    --primary: #6C9BD2;
+    --primary-hover: #85AFE0;
+    --primary-soft: rgba(108, 155, 210, 0.14);
 
-    --text-primary: #1F2937;
-    --text-secondary: #6B7280;
-    --text-muted: #9CA3AF;
+    /* Secondary */
+    --secondary: #A9C7E8;
 
-    --success-bg: #D1FAE5;
-    --success-text: #065F46;
-    --warning-bg: #FEF3C7;
-    --warning-text: #92400E;
-    --danger-bg: #FEE2E2;
-    --danger-text: #991B1B;
-    --info-bg: #E0F2FE;
-    --info-text: #075985;
+    /* Background */
+    --bg-base: #172536;
+
+    /* Glass Surface */
+    --surface: rgba(34, 53, 74, 0.72);
+    --surface-strong: rgba(41, 62, 85, 0.88);
+    --surface-solid: #22354A;
+
+    /* Border */
+    --border-glass: rgba(169, 199, 232, 0.12);
+    --border-subtle: rgba(169, 199, 232, 0.10);
+
+    /* Text */
+    --text-primary: #E8EEF5;
+    --text-secondary: #AAB8C8;
+    --text-muted: #78899D;
+
+    /* Status */
+    --success-bg: rgba(52, 211, 153, 0.14);
+    --success-text: #6EE7B7;
+
+    --warning-bg: rgba(251, 191, 36, 0.14);
+    --warning-text: #FCD34D;
+
+    --danger-bg: rgba(248, 113, 113, 0.14);
+    --danger-text: #FCA5A5;
+
+    --info-bg: rgba(96, 165, 250, 0.14);
+    --info-text: #93C5FD;
 
     --radius-sm: 10px;
     --radius-md: 14px;
@@ -547,7 +561,7 @@ textarea {
 }
 
 .btn-ghost {
-    background: rgba(255, 255, 255, 0.72);
+    background: var(--surface);
     color: var(--text-primary);
     border-color: var(--border-subtle);
 }
@@ -577,8 +591,7 @@ textarea {
     height: 38px;
     border-radius: var(--radius-sm);
     border: 1px solid var(--border-subtle);
-    background: rgba(255, 255, 255, 0.72);
-    color: var(--text-primary);
+    background: var(--surface);
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -788,7 +801,7 @@ textarea {
 .reminder-item {
     padding: 14px 16px;
     border-radius: var(--radius-md);
-    background: rgba(255, 255, 255, 0.72);
+    background: var(--surface);
     border: 1px solid var(--border-subtle);
     display: flex;
     flex-direction: column;
@@ -900,7 +913,7 @@ textarea {
 .task-card {
     padding: 16px 18px;
     border-radius: var(--radius-md);
-    background: rgba(255, 255, 255, 0.76);
+    background: var(--surface);
     border: 1px solid var(--border-subtle);
     display: flex;
     align-items: center;
@@ -1071,7 +1084,7 @@ textarea {
     border-radius: var(--radius-sm);
     border: 1px solid rgba(22, 78, 59, 0.18);
     background: rgba(255, 255, 255, 0.88);
-    color: var(--text-primary);
+    color: black;
     transition: border-color var(--transition), box-shadow var(--transition), background-color var(--transition);
 }
 
